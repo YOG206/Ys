@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Yogasuthan N — Portfolio</title>
+  <style>
+    :root{
+      --accent:#0ea5a4;
+      --bg:#0a0f1f;
+      --card:rgba(255,255,255,0.05);
+      --muted:#94a3b8;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:Inter,system-ui,Segoe UI,Roboto,Arial;background:var(--bg);color:#e6eef6;line-height:1.6}
+    header{min-height:90vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:20px;background:linear-gradient(180deg,#0f172a,#0a0f1f)}
+    header h1{font-size:2.5rem}
+    header p{color:var(--muted);margin-top:8px}
+    header .cta-group{margin-top:20px;display:flex;gap:12px}
+    .cta{padding:12px 20px;border-radius:999px;background:var(--accent);color:#041;cursor:pointer;font-weight:600;text-decoration:none;transition:0.3s}
+    .cta:hover{transform:scale(1.05);opacity:0.9}
+    main{max-width:900px;margin:auto;padding:40px 20px}
+    section{margin-bottom:60px}
+    .section-title{text-align:center;font-size:1.8rem;margin-bottom:20px;font-weight:700}
+    .card{background:var(--card);backdrop-filter:blur(8px);padding:20px;border-radius:16px;box-shadow:0 8px 30px rgba(0,0,0,0.5);transition:0.3s}
+    .card:hover{transform:translateY(-5px)}
+    .skills{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+    .skill{background:rgba(255,255,255,0.08);padding:10px 14px;border-radius:999px;font-size:0.95rem;transition:0.3s}
+    .skill:hover{background:var(--accent);color:#041}
+    .projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+    .project h3{margin:0 0 8px}
+    form{display:flex;flex-direction:column;gap:12px;margin-top:16px}
+    input,textarea{padding:10px;border-radius:8px;border:1px solid #333;background:#111;color:#fff}
+    button{padding:12px;border-radius:8px;background:var(--accent);border:none;color:#041;font-weight:600;cursor:pointer;transition:0.3s}
+    button:hover{transform:scale(1.05);opacity:0.9}
+    footer{text-align:center;color:var(--muted);padding:20px 10px;margin-top:40px;font-size:0.9rem}
+  </style>
+</head>
+<body>
+
+  <!-- Hero Section -->
+  <header>
+    <h1>Yogasuthan N</h1>
+    <p>Information Technology • Register No: 24BCS036</p>
+    <div class="cta-group">
+      <a href="#projects" class="cta">View Projects</a>
+      <a href="#contact" class="cta">Contact Me</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- About -->
+    <section id="about">
+      <h2 class="section-title">About Me</h2>
+      <div class="card">
+        <p>Hello 👋 I am <strong>Yogasuthan N</strong>, an Information Technology student skilled in C, C++, Python, and front-end development (HTML, CSS, JavaScript). I also design layouts using Canva and manage code with GitHub.</p>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+      <h2 class="section-title">Skills</h2>
+      <div class="card skills">
+        <span class="skill">C Programming</span>
+        <span class="skill">C++ Programming</span>
+        <span class="skill">Python</span>
+        <span class="skill">HTML / CSS / JavaScript</span>
+        <span class="skill">Canva (UI / Layouts)</span>
+        <span class="skill">Git & GitHub</span>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+      <h2 class="section-title">Projects</h2>
+      <div class="projects">
+        <div class="card project">
+          <h3>Digital Portfolio</h3>
+          <p>A responsive portfolio website built with HTML, CSS, and JavaScript. Designed to showcase academic and personal projects.</p>
+        </div>
+        <div class="card project">
+          <h3>Canva Designs</h3>
+          <p>Created multiple layout mockups and assets for presentations and academic work using Canva.</p>
+        </div>
+        <div class="card project">
+          <h3>GitHub Projects</h3>
+          <p>Maintained project versions with Git and collaborated using GitHub repositories.</p>
+          <a class="cta" href="https://github.com/your-username" target="_blank">Visit GitHub</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <h2 class="section-title">Contact Me</h2>
+      <div class="card">
+        <p><strong>Phone:</strong> 6385583466</p>
+        <p><strong>Email:</strong> yogasuthan06@gmail.com</p>
+        <p><strong>Location:</strong> India</p>
+
+        <!-- Integrated Formspree Form -->
+        <form action="https://formspree.io/f/yourformid" method="POST">
+          <input type="text" name="name" placeholder="Your Name" required>
+          <input type="email" name="_replyto" placeholder="Your Email" required>
+          <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+          <button type="submit">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © <span id="year"></span> Yogasuthan N — Built with HTML, CSS & JavaScript
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
